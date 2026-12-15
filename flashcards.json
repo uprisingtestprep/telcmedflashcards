@@ -1,0 +1,2502 @@
+[
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Leseverstehen: Was ist die Hauptaussage eines Textes?",
+  "back": "Der zentrale Gedanke, den der ganze Text vermitteln will. Sie lässt sich meist in einem Satz zusammenfassen, zum Beispiel: Die Diagnose einer Hypertonie erfordert wiederholte Messungen."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Detailfrage im telc-Lesen",
+  "back": "Gefragt ist eine konkrete Angabe im Text, etwa eine Zahl, Dosis oder Frist. Man sucht die Stelle im Text und vergleicht sie genau mit jeder Option."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Überschrift einem Absatz zuordnen",
+  "back": "Die passende Überschrift fasst den Absatz inhaltlich zusammen, ohne Neues hinzuzufügen. Falsche Überschriften nennen Themen, die im Absatz nicht vorkommen."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Textart: Beipackzettel (Packungsbeilage)",
+  "back": "Informationstext zu einem Medikament mit Anwendung, Dosierung, Nebenwirkungen und Warnhinweisen. Typisch sind Imperative und Konditionalsätze: Nehmen Sie die Tabletten unzerkaut ein."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Textart: Leitlinienauszug",
+  "back": "Evidenzbasierte Handlungsempfehlung für Ärztinnen und Ärzte. Typisch sind Modalverben und Passiv: Die Diagnose sollte durch eine zweite Messung gesichert werden."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Textart: Studienabstract",
+  "back": "Kurzzusammenfassung einer wissenschaftlichen Studie mit Hintergrund, Methode, Ergebnis und Schlussfolgerung. Man liest zuerst Ergebnis und Schlussfolgerung."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Was bedeutet randomisiert?",
+  "back": "Die Teilnehmenden werden per Zufall der Interventions- oder Kontrollgruppe zugeteilt. Beispiel: In der randomisierten Studie erhielten 90 Personen das Medikament, 90 ein Placebo."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Was bedeutet Kontrollgruppe?",
+  "back": "Vergleichsgruppe, die die Intervention nicht oder eine Standardbehandlung erhält. Beispiel: Die Kontrollgruppe bekam nur eine schriftliche Information."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Querschnittsstudie: was kann sie nicht zeigen?",
+  "back": "Sie erfasst nur einen Zeitpunkt und zeigt Zusammenhänge, aber keine Ursache und Wirkung. Beispiel: Wer wenig schläft, ist häufiger übergewichtig."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Zusammenhang gegenüber Kausalität",
+  "back": "Ein Zusammenhang bedeutet, dass zwei Merkmale gemeinsam auftreten. Kausalität heißt, dass das eine das andere verursacht. Das muss eine Studie erst belegen."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Sensitivität eines Tests",
+  "back": "Anteil der Erkrankten, die der Test erkennt. Beispiel: Eine Sensitivität von 92 % bedeutet, dass 92 von 100 Kranken positiv getestet werden."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Falsch positives Ergebnis",
+  "back": "Der Test ist positiv, obwohl die Person nicht erkrankt ist. Beispiel: Ein auffälliger Stuhltest muss durch eine Koloskopie bestätigt werden."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Bezugswörter im Text: Worauf bezieht sich dieses?",
+  "back": "Pronomen und Demonstrativa verweisen meist auf das zuletzt genannte, passende Substantiv im vorigen Satz. Man ersetzt das Wort probehalber durch die Kandidaten."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Signalwort: dagegen, hingegen, jedoch",
+  "back": "Sie kündigen einen Gegensatz an. Beispiel: Der D-Dimer-Test schließt eine Embolie aus, ein positiver Wert ist dagegen unspezifisch."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Signalwort: daher, deshalb, folglich",
+  "back": "Sie markieren eine Folgerung. Beispiel: Die Wirkung ist verfälscht, daher wird Fructosamin bestimmt."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Meta-Analyse",
+  "back": "Statistische Zusammenfassung mehrerer Einzelstudien zu derselben Frage. Sie liefert eine genauere Schätzung als eine einzelne Studie."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Kohortenstudie",
+  "back": "Eine Gruppe von Personen wird über einen Zeitraum beobachtet, um zu sehen, wer erkrankt. Beispiel: 4.200 Patienten mit Vorhofflimmern wurden über drei Jahre begleitet."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Unspezifisch (im Befundtext)",
+  "back": "Ein Zeichen oder Test, der bei vielen Erkrankungen auftreten kann und daher keine Diagnose beweist. Beispiel: Ein erhöhter D-Dimer-Wert ist unspezifisch."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Nebenwirkung, Kontraindikation, Wechselwirkung",
+  "back": "Nebenwirkung: unerwünschte Wirkung. Kontraindikation: Gegengrund für eine Anwendung. Wechselwirkung: gegenseitige Beeinflussung von Medikamenten."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Einnahmehinweis: nüchtern",
+  "back": "Auf leeren Magen, meist mindestens 30 Minuten vor dem Essen. Beispiel: Levothyroxin wird morgens nüchtern eingenommen."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Einnahmehinweis: unzerkaut",
+  "back": "Die Tablette darf nicht gekaut oder zerteilt werden, meist wegen verzögerter Freisetzung oder Magenschutz."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Vergessene Einnahme: richtiges Vorgehen",
+  "back": "Die nächste Dosis zur gewohnten Zeit nehmen und nie die doppelte Menge nachholen, sofern der Beipackzettel nichts anderes sagt."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Rhabdomyolyse",
+  "back": "Schwerer Muskelzerfall mit Muskelschmerz und dunklem Urin, zum Beispiel als seltene Nebenwirkung von Statinen. Kreatinkinase bestimmen und Therapie unterbrechen."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Anämie: Folge für den HbA1c",
+  "back": "Bei Blutarmut oder nach Transfusion kann der HbA1c verfälscht sein, weshalb alternative Parameter wie Fructosamin genutzt werden."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Rehydrierung: oral oder intravenös?",
+  "back": "Oral bei leichtem bis mäßigem Mangel, intravenös bei Erbrechen ohne Aufnahme, Bewusstseinstrübung oder Schockzeichen."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Delir gegenüber Demenz",
+  "back": "Delir: akuter Beginn, Schwankungen, oft reversibel. Demenz: schleichender Beginn, meist fortschreitend."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Adhärenz gegenüber Compliance",
+  "back": "Compliance: Befolgen der Anweisungen. Adhärenz: gemeinsam vereinbartes Therapieverhalten auf Augenhöhe."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Stationsmitteilung: typische Merkmale",
+  "back": "Kurzer, sachlicher Text mit Datum, Uhrzeit und Handlungsaufforderung. Beispiel: Die Visite beginnt ab Januar um 8.30 Uhr."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Pressemitteilung einer Klinik",
+  "back": "Informiert die Öffentlichkeit über Neuerungen, zum Beispiel eine neue Station. Sie nennt Ziel, Zielgruppe und Eckdaten, etwa die Zahl der Betten."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Merkblatt für Patienten",
+  "back": "Verständlicher Informationstext mit Anweisungen und Warnzeichen. Beispiel: Bei Fieber oder Nachblutung suchen Sie umgehend ärztliche Hilfe."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Fortbildungsartikel: Aufbau",
+  "back": "Einleitung mit Problem, Hauptteil mit Fakten oder Empfehlungen, Schluss mit Folgerung. Hilfreich: Zwischenüberschriften und Fettdruck beachten."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Konjunktiv im Fachtext: kann, könnte",
+  "back": "Kann drückt Möglichkeit aus, könnte größere Vorsicht. Beispiel: Die Rötung könnte auf eine Infektion hindeuten."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Nominalstil im Lesetext",
+  "back": "Verben werden als Nomen ausgedrückt: die Durchführung der Messung statt die Messung wird durchgeführt. Im Text die zugrunde liegende Handlung erkennen."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Tabelle oder Grafik im Lesetext auswerten",
+  "back": "Zuerst Titel, Achsenbeschriftung und Einheiten lesen, dann den gefragten Wert suchen und mit den Antwortoptionen vergleichen. Beispiel: In der Tabelle sank die Infektionsrate von 12 auf 7 Prozent, also um fünf Prozentpunkte."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Strategie bei Lesetext mit Multiple Choice",
+  "back": "Erst Frage lesen, dann die Stelle im Text suchen, jede Option am Text prüfen und Optionen mit absoluten Wörtern wie immer oder nie misstrauisch ansehen."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Absolute Formulierungen in Optionen",
+  "back": "Wörter wie immer, nie, ausschließlich oder sofort sind in medizinischen Texten oft ein Hinweis auf eine falsche Option."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Ergebnis gegenüber Schlussfolgerung im Abstract",
+  "back": "Das Ergebnis nennt Zahlen und Befunde. Die Schlussfolgerung bewertet sie und gibt eine Empfehlung oder Einschränkung."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Verweildauer",
+  "back": "Durchschnittliche Dauer des stationären Aufenthalts in Tagen. Beispiel: Die Verweildauer betrug 6,2 Tage."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Rückstellungsfrist",
+  "back": "Zeitraum, in dem eine Person von einer Maßnahme, etwa der Blutspende, ausgeschlossen ist. Beispiel: vier Monate nach einer Tätowierung."
+ },
+ {
+  "domain": "leseverstehen_fachtexte",
+  "front": "Textart: Fallbeschreibung (Case Report)",
+  "back": "Kurzer Bericht über einen einzelnen Patienten mit Beschwerden, Befund, Behandlung und Verlauf. Beispiel: Ein 58-jähriger Mann kam mit Druckschmerz hinter dem Brustbein."
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Hörverstehen: Was bedeutet „Nykturie“, wenn ein Patient davon berichtet?",
+  "back": "Nächtliches Wasserlassen, das den Schlaf unterbricht. Beispiel: „Ich muss nachts dreimal zur Toilette.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Wie nennt der Arzt das Gefühl, nicht genug Luft zu bekommen?",
+  "back": "Dyspnoe oder Atemnot. Beispiel: „Seit dem Infekt bekomme ich schon beim Treppensteigen schlecht Luft.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was ist mit „Orthopnoe“ gemeint?",
+  "back": "Atemnot im Liegen, die sich im Sitzen bessert. Beispiel: „Ich brauche drei Kissen, sonst bekomme ich keine Luft.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was bedeutet „Belastungsdyspnoe“?",
+  "back": "Atemnot, die erst bei körperlicher Anstrengung auftritt. Beispiel: „Nach zwei Stockwerken muss ich stehen bleiben.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was heißt „Pollakisurie“ in der Patientenschilderung?",
+  "back": "Häufiges Wasserlassen in kleinen Mengen. Beispiel: „Ich muss alle halbe Stunde, aber es kommt nur wenig.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Wie hört man eine Verneinung im Anamnesegespräch heraus?",
+  "back": "Achten Sie auf „kein“, „nie“, „weder noch“, „nicht mehr“. Beispiel: „Fieber hatte ich nie, und Husten habe ich auch nicht.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Welche Signalwörter zeigen eine zeitliche Entwicklung an?",
+  "back": "Zum Beispiel „seit“, „zunächst“, „danach“, „inzwischen“, „immer häufiger“. Beispiel: „Seit zwei Wochen wird es schlimmer.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Wie unterscheidet man „Dauer“ und „Zeitpunkt“ beim Hören?",
+  "back": "Dauer: „seit drei Tagen“, „über Wochen“. Zeitpunkt: „gestern Abend“, „vor einem Jahr“. Notieren Sie beides getrennt."
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Hörstrategie: Was notieren Sie bei einem Anamnesegespräch zuerst?",
+  "back": "Leitsymptom, Beginn, Dauer und Verlauf in Stichworten. Beispiel: „Brustdruck, drei Wochen, bei Belastung.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was bedeutet „Ausstrahlung“ im Zusammenhang mit Schmerz?",
+  "back": "Der Schmerz breitet sich in andere Körperregionen aus. Beispiel: „Der Schmerz zieht vom Brustbein in den linken Arm.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was ist ein „Leitsymptom“?",
+  "back": "Das wichtigste Beschwerdebild, das den Patienten zum Arzt führt. Beispiel: „Hauptsächlich habe ich Kopfschmerzen.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Wie lautet der Fachbegriff für Schwarzfärbung des Stuhls durch Blut aus dem oberen Magen-Darm-Trakt?",
+  "back": "Melaena oder Teerstuhl. Beispiel: „Der Stuhl war schwarz, klebrig und roch sehr stark.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was bedeutet „Synkope“?",
+  "back": "Kurzer Bewusstseinsverlust durch verminderte Hirndurchblutung. Beispiel: „Mir wurde schwarz vor Augen, dann lag ich am Boden.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Hörstrategie: Wie erkennt man die Absicht eines Sprechers?",
+  "back": "Achten Sie auf Satzmodus und Redemittel: Bitte („Könnten Sie …“), Sorge („Ich habe Angst, dass …“), Beschwerde („Es stört mich, dass …“)."
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was ist „Adhärenz“ in Patientengesprächen?",
+  "back": "Die Therapietreue, also wie genau der Patient Medikamente und Empfehlungen befolgt. Beispiel: „Ich vergesse die Tablette oft.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was bedeutet „Vorerkrankung“?",
+  "back": "Eine Erkrankung, die schon vor dem aktuellen Problem bestand. Beispiel: „Ich habe seit Jahren Bluthochdruck.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was ist mit „Bedarfsmedikation“ gemeint?",
+  "back": "Ein Medikament, das nur bei Bedarf eingenommen wird. Beispiel: „Ibuprofen nehme ich nur bei Rückenschmerzen.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Wie sagt ein Patient, dass er etwas nicht verträgt?",
+  "back": "„Ich reagiere allergisch“, „ich vertrage das nicht“, „davon wird mir übel“. Beispiel: „Gegen Penicillin bin ich allergisch.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was ist ein „Exanthem“?",
+  "back": "Ein Hautausschlag, der oft großflächig auftritt. Beispiel: „Nach der Tablette hatte ich am ganzen Körper Ausschlag.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was bedeutet „Ödem“ in der Patientensprache?",
+  "back": "Wassereinlagerung im Gewebe, etwa „dicke Beine“. Beispiel: „Abends sind meine Knöchel geschwollen.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was heißt „Erbrechen von Kaffeesatz“?",
+  "back": "Dunkelbraunes Erbrochenes durch angedautes Blut aus dem Magen. Beispiel: „Ich habe schwarzbraune Massen erbrochen.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was ist „Inappetenz“?",
+  "back": "Appetitlosigkeit. Beispiel: „Seit Tagen habe ich keinen Hunger und esse kaum etwas.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Wie erkennen Sie beim Hören einen Widerspruch zwischen Patient und Arzt?",
+  "back": "Typisch sind „Aber …“, „Das habe ich nicht gesagt“, „Ich dachte, …“. Beispiel: „Ich dachte, man darf das Antibiotikum absetzen.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was bedeutet „Allgemeinzustand reduziert“, wenn ein Patient sich schlapp fühlt?",
+  "back": "Der Patient wirkt insgesamt geschwächt und weniger belastbar. Beispiel: „Ich bin seit Tagen müde und kraftlos.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Wie nennt man das Gefühl, dass sich alles dreht?",
+  "back": "Drehschwindel (Vertigo). Beispiel: „Beim Aufstehen dreht sich alles um mich herum.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was ist ein „Vernichtungsschmerz“?",
+  "back": "Ein plötzlicher, extrem starker Schmerz, der Todesangst auslösen kann. Beispiel: „Es war wie ein Schlag, der schlimmste Schmerz meines Lebens.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was bedeutet „Nachtschweiß“?",
+  "back": "Starkes Schwitzen in der Nacht, sodass die Kleidung gewechselt werden muss. Es kann ein Warnzeichen sein."
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Wie sagt ein Patient, dass er etwas nicht beurteilen kann?",
+  "back": "„Das weiß ich nicht genau“, „ich bin nicht sicher“, „ich glaube“. Beispiel: „Ich glaube, die Impfung war vor zwölf Jahren.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was ist „Verlaufsbeschreibung“ im Anamnesegespräch?",
+  "back": "Die Darstellung, wie sich die Beschwerden über die Zeit verändert haben. Beispiel: „Zuerst nur abends, jetzt auch tagsüber.“"
+ },
+ {
+  "domain": "hoerverstehen_arzt_patient",
+  "front": "Was bedeutet „Ausschlussfrage“ in der Anamnese?",
+  "back": "Eine Frage, die ein Symptom abklärt und im Gespräch häufig verneint wird. Beispiel: „Haben Sie Fieber oder Nachtschweiß?“"
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Hörstrategie: Was solltest du vor dem Hören eines Vortrags tun?",
+  "back": "Die Aufgaben lesen und Schlüsselwörter markieren. Beispiel: Bei der Frage nach der Dosierung achtest du gezielt auf Zahlen und Einheiten."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Redemittel im Vortrag: \"Zusammenfassend lässt sich sagen ...\"",
+  "back": "Der Redner leitet das Fazit ein. Beispiel: Zusammenfassend lässt sich sagen, dass die Frühmobilisation das Risiko einer Thrombose senkt."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Redemittel: \"Im Gegensatz dazu ...\"",
+  "back": "Signalisiert einen Kontrast zur vorher genannten Aussage. Beispiel: Im Gegensatz dazu zeigt die Colitis ulcerosa nur einen Befall des Dickdarms."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"Visite\"?",
+  "back": "Die regelmäßige Besprechung und Untersuchung der Patienten am Bett durch das ärztliche Team. Beispiel: Bei der Visite wird die Antibiotikatherapie festgelegt."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was ist ein \"Konsil\"?",
+  "back": "Die Anfrage an eine andere Fachabteilung zur Mitbeurteilung eines Patienten. Beispiel: Wir fordern ein kardiologisches Konsil an."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"Procedere\"?",
+  "back": "Das weitere geplante Vorgehen. Beispiel: Procedere: Kontrolle der Laborwerte in 24 Stunden."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"Anamnese\" im Hörtext?",
+  "back": "Die Vorgeschichte des Patienten, die im Gespräch erhoben wird. Beispiel: In der Anamnese berichtet er über Brustschmerz bei Belastung."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Unterschied \"akut\" und \"chronisch\"",
+  "back": "Akut: plötzlich beginnend und meist kurz. Chronisch: lang andauernd oder wiederkehrend. Beispiel: akute Bronchitis, chronische Bronchitis."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"progredient\"?",
+  "back": "Fortschreitend oder sich verschlechternd. Beispiel: Die Niereninsuffizienz verläuft progredient."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"regredient\"?",
+  "back": "Rückläufig oder sich bessernd. Beispiel: Die Schwellung ist unter Therapie regredient."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"Verlegung\"?",
+  "back": "Der Wechsel eines Patienten auf eine andere Station oder in ein anderes Haus. Beispiel: Die Verlegung auf die Intensivstation erfolgte um 22 Uhr."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"nüchtern\" vor einer Untersuchung?",
+  "back": "Keine feste Nahrung und meist keine Getränke außer klaren Flüssigkeiten bis zu einer bestimmten Zeit. Beispiel: Der Patient muss ab Mitternacht nüchtern bleiben."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Zahlen im Hörtext: Worauf achten?",
+  "back": "Auf Einheiten, Zeitangaben und Zahlen, die sich ähneln (13 und 30, 15 und 50). Beispiel: 15 mg bedeutet nicht 50 mg."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was heißt \"hämodynamisch stabil\"?",
+  "back": "Der Kreislauf ist ausreichend stabil, kein Schock. Beispiel: Der Patient ist hämodynamisch stabil."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"Entlassmanagement\"?",
+  "back": "Die Organisation der Weiterversorgung nach dem Krankenhausaufenthalt. Beispiel: Das Entlassmanagement beantragt eine Anschlussheilbehandlung."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"Compliance\"?",
+  "back": "Das Befolgen der ärztlichen Empfehlungen durch den Patienten. Der modernere Begriff Adhärenz betont die gemeinsame Entscheidung. Beispiel: Die Compliance bei der Medikamenteneinnahme ist gering."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"Kontraindikation\"?",
+  "back": "Ein Grund, der gegen eine Maßnahme oder ein Medikament spricht. Beispiel: Schwangerschaft ist eine Kontraindikation für ACE-Hemmer."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"Indikation\"?",
+  "back": "Der medizinische Grund für eine Maßnahme. Beispiel: Die Indikation zur Operation besteht bei akuter Appendizitis."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"Prophylaxe\"?",
+  "back": "Vorbeugung. Beispiel: Thromboseprophylaxe mit niedermolekularem Heparin nach der Operation."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was ist ein \"Beinahefehler\"?",
+  "back": "Ein Fehler, der rechtzeitig bemerkt wurde und keinen Schaden verursacht hat. Beispiel: Die falsche Beschriftung wurde vor der Gabe entdeckt."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"Referent\" im Hörtext?",
+  "back": "Die Person, die den Fachvortrag hält. Beispiel: Der Referent erläutert die neuen Leitlinien."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Redemittel: \"Zunächst ... anschließend ... schließlich\"",
+  "back": "Sie gliedern eine Reihenfolge von Schritten. Beispiel: Zunächst wird der Patient aufgeklärt, anschließend punktiert, schließlich überwacht."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"Monitoring\"?",
+  "back": "Die kontinuierliche Überwachung von Vitalwerten. Beispiel: Der Patient erhält ein EKG-Monitoring."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Wofür steht \"RASS\" in der Übergabe?",
+  "back": "Richmond Agitation-Sedation Scale, eine Skala für die Sedierungstiefe. Beispiel: RASS minus 3 bedeutet mäßige Sedierung."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"Perfusor\"?",
+  "back": "Eine Spritzenpumpe für die kontinuierliche Gabe eines Medikaments. Beispiel: Heparin läuft über den Perfusor."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"kalkulierte Antibiotikatherapie\"?",
+  "back": "Antibiotikabeginn vor dem Erregernachweis nach der wahrscheinlichsten Ursache. Beispiel: Kalkuliert wird mit Ceftriaxon begonnen."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"Sequenztherapie\"?",
+  "back": "Der Wechsel von intravenöser auf orale Gabe desselben Wirkprinzips. Beispiel: Nach Besserung folgt die Sequenztherapie auf orales Amoxicillin."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"Sturzprophylaxe\"?",
+  "back": "Maßnahmen, die Stürze verhindern, zum Beispiel Nachtlicht, Hilfsmittel und Begleitung. Beispiel: Bei verwirrten Patienten ist Sturzprophylaxe wichtig."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"Delir\"?",
+  "back": "Eine akute Verwirrtheit mit Störung von Aufmerksamkeit und Bewusstsein. Beispiel: Postoperativ entwickelte sie ein Delir."
+ },
+ {
+  "domain": "hoerverstehen_vortrag_visite",
+  "front": "Was bedeutet \"Aspiration\"?",
+  "back": "Das Eindringen von Nahrung oder Flüssigkeit in die Atemwege. Beispiel: Bei Schluckstörung besteht Aspirationsgefahr."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Verb mit Präposition: Verdacht",
+  "back": "Verdacht auf + Akkusativ. Beispiel: Es besteht der Verdacht auf eine Lungenembolie."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Verb mit Präposition: klagen",
+  "back": "klagen über + Akkusativ. Beispiel: Der Patient klagt über Schwindel und Übelkeit."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Verb mit Präposition: leiden",
+  "back": "leiden an + Dativ bei Krankheiten. Beispiel: Sie leidet an einer Herzinsuffizienz."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Verb mit Präposition: überweisen",
+  "back": "überweisen an + Akkusativ, zur Weiterbehandlung. Beispiel: Ich überweise Sie an einen Kardiologen."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Verb mit Präposition: verzichten",
+  "back": "verzichten auf + Akkusativ. Beispiel: Auf Alkohol sollten Sie während der Therapie verzichten."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Verb mit Präposition: allergisch sein",
+  "back": "allergisch gegen + Akkusativ. Beispiel: Der Patient ist allergisch gegen Penicillin."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Fachverb: sich darstellen",
+  "back": "Beschreibt, wie etwas in einer Untersuchung erscheint. Beispiel: Der Tumor stellt sich im MRT signalreich dar."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Fachverb: sprechen für",
+  "back": "Etwas macht eine Diagnose wahrscheinlich. Beispiel: Die erhöhten Troponinwerte sprechen für einen Infarkt."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Fachverb: hinweisen auf",
+  "back": "Etwas liefert einen Hinweis. Beispiel: Die Leukozytose weist auf eine bakterielle Infektion hin."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Konnektor kausal: da, weil, denn",
+  "back": "Drücken einen Grund aus. Da und weil leiten Nebensätze ein, denn steht in einem Hauptsatz. Beispiel: Er wurde stationär aufgenommen, da die Sauerstoffsättigung abgefallen war."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Konnektor konzessiv: obwohl, trotzdem",
+  "back": "Drücken einen Gegensatz aus. Obwohl leitet einen Nebensatz ein. Beispiel: Obwohl die Therapie begonnen wurde, stieg das Fieber weiter."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Konnektor final: damit, um ... zu",
+  "back": "Nennen den Zweck einer Handlung. Beispiel: Der Patient wurde intubiert, damit die Atemwege gesichert werden."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Konnektor konsekutiv: sodass",
+  "back": "Nennt die Folge. Beispiel: Der Blutdruck war stark erhöht, sodass eine i. v. Therapie notwendig wurde."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Konnektor konditional: falls, wenn",
+  "back": "Nennen eine Bedingung. Beispiel: Falls die Schmerzen zunehmen, stellen Sie sich bitte erneut vor."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Konnektor modal: indem",
+  "back": "Nennt das Mittel, mit dem etwas erreicht wird. Beispiel: Die Wunde heilt besser, indem man sie feucht hält."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Präposition mit Genitiv: aufgrund, wegen, trotz",
+  "back": "Nach diesen Präpositionen steht der Genitiv. Beispiel: Aufgrund der eingeschränkten Nierenfunktion wurde die Dosis reduziert."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Nominalisierung: Umstellung",
+  "back": "Aus dem Verb umstellen wird das Nomen die Umstellung. Beispiel: Nach der Umstellung der Medikation besserten sich die Beschwerden."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Nominalisierung: Sicherung",
+  "back": "Aus sichern wird die Sicherung. Beispiel: Zur Sicherung der Diagnose wurde eine Biopsie entnommen."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Nominalisierung: Abklärung",
+  "back": "Aus abklären wird die Abklärung. Beispiel: Die Patientin wurde zur weiteren Abklärung stationär aufgenommen."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Funktionsverbgefüge: zur Anwendung kommen",
+  "back": "Entspricht angewendet werden. Beispiel: Das Präparat kommt bei Kindern nicht zur Anwendung."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Funktionsverbgefüge: in Betracht ziehen",
+  "back": "Entspricht erwägen. Beispiel: Wir ziehen eine operative Therapie in Betracht."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Funktionsverbgefüge: in Behandlung stehen",
+  "back": "Bedeutet, dass jemand ärztlich betreut wird. Beispiel: Er steht seit Jahren in Behandlung bei einem Rheumatologen."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Vorgangspassiv Perfekt",
+  "back": "Partizip II + worden + sein. Beispiel: Der Patient ist gestern operiert worden."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Passiv mit Modalverb",
+  "back": "Modalverb + Partizip II + werden. Beispiel: Der Patient muss engmaschig überwacht werden."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Passiversatz mit sich lassen",
+  "back": "Statt kann gemacht werden: lässt sich machen. Beispiel: Der Verband lässt sich leicht wechseln."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Passiversatz mit -bar",
+  "back": "Das Adjektiv auf -bar ersetzt kann werden. Beispiel: Die Wunde ist gut behandelbar."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Konjunktiv II in Bedingungssätzen",
+  "back": "würde + Infinitiv oder Konjunktiv-II-Form. Beispiel: Wenn die Schmerzen zunähmen, würden wir erneut röntgen."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Konnektor temporal: nachdem, bevor, sobald",
+  "back": "Nachdem und sobald beschreiben, was vorher geschah, bevor nennt das Spätere. Beispiel: Nachdem das Antibiotikum gegeben worden war, sank das Fieber."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Relativpronomen im Genitiv: dessen, deren",
+  "back": "Dessen für maskulin und neutral, deren für feminin und Plural. Beispiel: Der Patient, dessen Blutdruck erhöht war, erhielt Amlodipin."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Partizipialattribut",
+  "back": "Ein Partizip vor dem Nomen ersetzt einen Relativsatz. Beispiel: die zunehmenden Beschwerden statt die Beschwerden, die zunehmen."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Nebensatz-Wortstellung",
+  "back": "Im Nebensatz steht das konjugierte Verb am Ende. Beispiel: Ich möchte wissen, ob ich die Tabletten nüchtern einnehmen darf."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Infinitiv mit zu nach wichtig",
+  "back": "Nach Ausdrücken wie wichtig oder empfehlenswert steht zu + Infinitiv. Beispiel: Es ist wichtig, regelmäßig den Blutzucker zu messen."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Je ... desto",
+  "back": "Zeigt eine proportionale Beziehung. Beispiel: Je früher die Therapie beginnt, desto besser ist die Prognose."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "entweder ... oder",
+  "back": "Nennt zwei sich ausschließende Möglichkeiten. Beispiel: Die Patientin wird entweder operiert oder bestrahlt."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Reflexives Verb: sich fühlen",
+  "back": "Das Reflexivpronomen richtet sich nach dem Subjekt. Beispiel: Die Patientin fühlt sich seit Tagen schlapp."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Vorgangspassiv: Bildung und Funktion",
+  "back": "werden plus Partizip II. Betont den Vorgang. Beispiel: Dem Patienten wird ein Venenkatheter gelegt."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Zustandspassiv: Bildung und Funktion",
+  "back": "sein plus Partizip II. Beschreibt das Ergebnis einer Handlung. Beispiel: Die Wunde ist verbunden."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Passiversatz mit sein plus zu plus Infinitiv",
+  "back": "Drückt Notwendigkeit oder Möglichkeit aus, wie müssen oder können plus Passiv. Beispiel: Die Dosis ist anzupassen."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Passiversatz mit sich lassen plus Infinitiv",
+  "back": "Bedeutet kann werden. Beispiel: Der Verdacht lässt sich durch eine Biopsie erhärten."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Adjektive auf -bar und -lich als Passiversatz",
+  "back": "Bedeutung: kann ... werden. Beispiel: Die Läsion ist gut behandelbar, die Dosis ist verträglich."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Konjunktiv II der Höflichkeit",
+  "back": "Würde oder könnte plus Infinitiv mildert Bitten. Beispiel: Könnten Sie bitte den Oberkörper frei machen?"
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Komparativ und Superlativ bei Verlaufsangaben",
+  "back": "Der Komparativ vergleicht mit als, der Superlativ steht mit am plus -sten. Beispiel: Die Schmerzen sind heute stärker als gestern, am stärksten sind sie nachts."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Konjunktiv II der Vergangenheit (Irrealis)",
+  "back": "hätte oder wäre plus Partizip II für nicht eingetretene Möglichkeiten. Beispiel: Hätte man früher operiert, wäre die Perforation vermeidbar gewesen."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Relativpronomen im Genitiv",
+  "back": "dessen (mask., neutr.), deren (fem., Plural). Beispiel: Der Patient, dessen Laborbefunde ausstehen, bleibt stationär."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Relativsatz mit Präposition",
+  "back": "Präposition plus Relativpronomen, Kasus nach dem Verb. Beispiel: Das Medikament, auf das er allergisch reagiert, wurde abgesetzt."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Partizip I als Attribut",
+  "back": "Aktiv und gleichzeitig. Beispiel: die den Blutdruck senkenden Medikamente (die den Blutdruck senken)."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Partizip II als Attribut",
+  "back": "Passiv oder abgeschlossen. Beispiel: die am Montag operierte Patientin (die operiert wurde)."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "zu plus Partizip I (Gerundiv)",
+  "back": "Bedeutet Notwendigkeit oder Möglichkeit passivisch. Beispiel: die zu erwartenden Nebenwirkungen (die erwartet werden)."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Nominalisierung: Nebensatz zu Nominalgruppe",
+  "back": "Nachdem das Antibiotikum gegeben wurde wird zu Nach der Gabe des Antibiotikums. Typisch für den Nominalstil in Arztbriefen."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Kausale Präpositionen mit Genitiv",
+  "back": "wegen, aufgrund, infolge plus Genitiv. Beispiel: Aufgrund des hohen Fiebers wurde der Patient aufgenommen."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Konzessiv: obwohl und trotz",
+  "back": "obwohl plus Nebensatz, trotz plus Genitiv. Beispiel: Trotz der Schmerzen lehnte er das Analgetikum ab."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Konnektor indem",
+  "back": "Gibt das Mittel an, Verb am Ende. Beispiel: Sie senken das Sturzrisiko, indem Sie Stolperfallen beseitigen."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Bedingung ohne wenn: Inversion",
+  "back": "Das Verb steht an erster Stelle. Beispiel: Sollten die Beschwerden anhalten, stellen Sie sich erneut vor."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "weder ... noch",
+  "back": "Enthält bereits die Verneinung, keine zusätzliche Negation. Beispiel: Der Patient hat weder Fieber noch Husten."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "nicht nur ..., sondern auch",
+  "back": "Feste Struktur für Ergänzung. Beispiel: Die Krankheit betrifft nicht nur die Lunge, sondern auch das Herz."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "müssen nicht gegenüber dürfen nicht",
+  "back": "müssen nicht: nicht erforderlich. dürfen nicht: verboten. Beispiel: Sie müssen nicht nüchtern sein, aber Sie dürfen nicht rauchen."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "sollten als Empfehlung",
+  "back": "sollten plus Infinitiv rät, ohne zu verbieten. Beispiel: Sie sollten Ihren Blutdruck täglich messen."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Funktionsverbgefüge in der Medizin",
+  "back": "Feste Verbindung aus Nomen und Verb. Beispiel: zur Anwendung kommen, in Betracht kommen, eine Untersuchung vornehmen."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Nebensatz mit ob (indirekte Frage)",
+  "back": "ob leitet eine Ja-Nein-Frage ein, Verb am Ende. Beispiel: Können Sie mir sagen, ob Sie Allergien haben?"
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Infinitiv mit zu nach es ist wichtig",
+  "back": "Beispiel: Es ist wichtig, ausreichend zu trinken. Bei trennbaren Verben steht zu zwischen Präfix und Stamm: aufzugeben."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "damit gegenüber um zu",
+  "back": "um zu bei gleichem Subjekt, damit bei verschiedenen. Beispiel: Er erklärt es genau, damit die Patientin keine Angst hat."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Adjektivdeklination ohne Artikel im Dativ Plural",
+  "back": "Endung -en. Beispiel: mit starken Schmerzen, bei chronischen Entzündungen."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Perfekt mit sein bei Zustandsänderung",
+  "back": "Bewegung und Zustandsänderung bilden das Perfekt mit sein. Beispiel: Die Patientin ist gestürzt und aufgewacht."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Reflexive Verben in der Anamnese",
+  "back": "sich erholen, sich erbrechen, sich fühlen. Beispiel: Der Patient hat sich erbrochen und fühlt sich schwach."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Pronominaladverbien mit wo(r)- und da(r)-",
+  "back": "Präposition plus Frage oder Verweis auf Sachen. Beispiel: Worauf müssen Sie achten? Darauf, nüchtern zu bleiben."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Verben mit festen Präpositionen",
+  "back": "leiden an, klagen über, verzichten auf, abhängen von, beruhen auf. Beispiel: Die Dosis hängt vom Gewicht ab."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Wechselpräpositionen bei Lokalisation",
+  "back": "wohin plus Akkusativ, wo plus Dativ. Beispiel: Der Schmerz strahlt in den Arm aus und sitzt hinter dem Brustbein."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "ohne zu und ohne dass",
+  "back": "ohne zu bei gleichem Subjekt, ohne dass bei verschiedenen. Beispiel: Er ging, ohne sich abzumelden."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Futur I als Vermutung",
+  "back": "werden plus Infinitiv plus wohl kann eine Annahme ausdrücken. Beispiel: Das wird wohl ein viraler Infekt sein."
+ },
+ {
+  "domain": "grammatik_medizin",
+  "front": "Plural von Thrombus, Virus, Zyste",
+  "back": "Thromben, Viren, Zysten. Auch Diagnosen, Befunde, Antibiotika. Beispiel: Es wurden mehrere Thromben nachgewiesen."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Hypogastrium",
+  "back": "Der Unterbauch oberhalb der Schambeinfuge. Beispiel: Die Patientin klagt über ziehende Schmerzen im Hypogastrium."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Mesogastrium (Nabelregion)",
+  "back": "Der mittlere Bauchbereich um den Nabel. Beispiel: Der Schmerz begann periumbilikal und wanderte später nach rechts unten."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Flanke",
+  "back": "Die seitliche Bauchregion zwischen Rippenbogen und Beckenkamm. Beispiel: Der Patient hat einen Klopfschmerz in der linken Flanke."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Fossa cubitalis",
+  "back": "Die Ellenbeuge, Zugang für Blutentnahmen. Beispiel: Das Blut wird aus der Vene in der Ellenbeuge abgenommen."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Regio axillaris",
+  "back": "Die Achselhöhle mit den axillären Lymphknoten. Beispiel: In der Axilla tastet man einen verschieblichen Lymphknoten."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Perineum (Damm)",
+  "back": "Die Region zwischen Anus und äußeren Genitalien. Beispiel: Nach der Geburt wurde der Damm genäht."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Nacken und Hals (Regio cervicalis)",
+  "back": "Der Übergang von Kopf zum Rumpf, Lage der Halswirbelsäule. Beispiel: Der Patient klagt über Steifigkeit in der Halsregion."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Brennender Schmerz",
+  "back": "Beschreibt oft Schleimhaut oder Nerven, etwa Sodbrennen oder Neuropathie. Beispiel: Die Schmerzen im Fuß sind brennend und nachts am stärksten."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Stechender Schmerz",
+  "back": "Scharf, punktuell, oft atemabhängig. Beispiel: Der stechende Schmerz verstärkt sich beim Einatmen."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Ziehender Schmerz",
+  "back": "Anhaltender, zerrender Schmerz, häufig in Muskeln und Rücken. Beispiel: Es zieht vom Kreuz bis ins Bein."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Krampfartiger Schmerz",
+  "back": "Wellenförmig und kolikartig bei Hohlorganen. Beispiel: Er hat krampfartige Bauchschmerzen mit Durchfall."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Bohrender Schmerz",
+  "back": "Tief, anhaltend, gut lokalisiert, typisch bei Zahn- oder Knochenschmerz. Beispiel: Der Schmerz im Zahn ist bohrend."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Reißender Schmerz",
+  "back": "Plötzlich einsetzend, sehr stark, bei Aortendissektion. Beispiel: Er spürte plötzlich einen reißenden Schmerz zwischen den Schulterblättern."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Vernichtungsschmerz",
+  "back": "Extrem starker, bedrohlicher Brustschmerz mit Todesangst, etwa beim Herzinfarkt. Beispiel: Der Vernichtungsschmerz hielt über 20 Minuten an."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Schmerzausstrahlung",
+  "back": "Schmerz, der sich vom Ursprungsort in andere Regionen fortsetzt. Beispiel: Der Schmerz strahlt in den linken Arm aus."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Abgeschlagenheit",
+  "back": "Allgemeine Kraftlosigkeit und Müdigkeit, unspezifisches Leitsymptom. Beispiel: Seit Tagen fühlt sie sich abgeschlagen."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Appetitlosigkeit (Inappetenz)",
+  "back": "Fehlender Hunger, oft bei Infekten und Tumoren. Beispiel: Die Inappetenz besteht seit zwei Wochen."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Gewichtsabnahme, ungewollt",
+  "back": "Verlust von Körpergewicht ohne Diät, Warnzeichen. Beispiel: Er hat in drei Monaten acht Kilo ungewollt abgenommen."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Nachtschweiß",
+  "back": "Starkes nächtliches Schwitzen, das Wäschewechsel erfordert. Beispiel: Der Patient berichtet über Nachtschweiß und Fieber."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Schüttelfrost",
+  "back": "Starkes Zittern mit Kältegefühl beim Fieberanstieg. Beispiel: Nach dem Schüttelfrost stieg die Temperatur auf 39,5 Grad."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Übelkeit und Erbrechen (Nausea, Emesis)",
+  "back": "Typische Symptome bei Magen-Darm-Infekt, Migräne und Medikamenten. Beispiel: Ihr ist seit dem Morgen übel, sie musste zweimal erbrechen."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Herzstolpern",
+  "back": "Wahrnehmung von Extrasystolen, einzelner Extraschläge. Beispiel: Er klagt über gelegentliches Herzstolpern in Ruhe."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Husten, trocken oder produktiv",
+  "back": "Trockener Husten ohne Auswurf, produktiver Husten mit Sputum. Beispiel: Der Husten ist seit einer Woche produktiv."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Auswurf (Sputum)",
+  "back": "Abgehustetes Bronchialsekret, beschrieben nach Farbe und Menge. Beispiel: Der Auswurf ist morgens gelblich."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Hämaturie",
+  "back": "Blut im Urin, sichtbar oder nur im Labor erkennbar. Beispiel: Der Patient bemerkte rötlichen Urin."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Polyurie",
+  "back": "Vermehrte Urinausscheidung, etwa bei Diabetes mellitus. Beispiel: Sie klagt über Polyurie und starken Durst."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Oligurie und Anurie",
+  "back": "Oligurie: stark verminderte Urinmenge. Anurie: fast kein Urin. Beispiel: Bei Anurie sollte die Niere dringend abgeklärt werden."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Hyperhidrose",
+  "back": "Übermäßiges Schwitzen, lokal oder am ganzen Körper. Beispiel: Er leidet an Hyperhidrose der Hände."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Lymphknotenschwellung",
+  "back": "Vergrößerte, tastbare Knoten, etwa bei Infekt oder Lymphom. Beispiel: Am Hals sind vergrößerte Lymphknoten tastbar."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Obere und untere Extremität",
+  "back": "Arme und Beine, mit proximalem und distalem Abschnitt. Beispiel: Die untere Extremität ist ödematös."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Sensibilitätsstörung",
+  "back": "Veränderte Wahrnehmung der Haut wie Taubheit oder Kribbeln. Beispiel: Er hat ein Kribbeln in den Fingerspitzen."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Parese und Plegie",
+  "back": "Parese: unvollständige Lähmung. Plegie: vollständige Lähmung. Beispiel: Nach dem Schlaganfall besteht eine Armparese rechts."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Dysästhesie",
+  "back": "Unangenehme, veränderte Hautempfindung bei Nervenschäden. Beispiel: Sie beschreibt Dysästhesien am Unterschenkel."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Aphasie",
+  "back": "Störung der Sprache nach Hirnschädigung, Verstehen oder Sprechen betroffen. Beispiel: Nach dem Infarkt zeigt er eine motorische Aphasie."
+ },
+ {
+  "domain": "wortschatz_anatomie_symptome",
+  "front": "Mydriasis und Miosis",
+  "back": "Mydriasis: weite Pupille. Miosis: enge Pupille. Beispiel: Bei Opiatintoxikation findet man eine Miosis."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "CRP (C-reaktives Protein)",
+  "back": "Akute-Phase-Protein, das bei Entzündungen und Infektionen im Blut ansteigt. Beispiel: Das CRP lag bei 120 mg/l, daher begannen wir eine Antibiotikatherapie."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Troponin",
+  "back": "Herzmuskelspezifischer Laborparameter, der bei Untergang von Kardiomyozyten steigt. Beispiel: Das hochsensitive Troponin war im Verlauf eindeutig erhöht."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "HbA1c",
+  "back": "Langzeitwert der Blutzuckereinstellung über etwa acht bis zwölf Wochen. Beispiel: Der HbA1c-Wert von 7,2 % spricht für eine akzeptable Einstellung."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "INR (International Normalized Ratio)",
+  "back": "Standardisierter Gerinnungswert zur Überwachung von Vitamin-K-Antagonisten. Beispiel: Der INR liegt mit 2,6 im therapeutischen Bereich."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "eGFR",
+  "back": "Geschätzte glomeruläre Filtrationsrate, aus Kreatinin, Alter und Geschlecht berechnet. Beispiel: Bei einer eGFR von 38 ml/min muss die Dosis angepasst werden."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Sonographie",
+  "back": "Bildgebung mit Ultraschall, ohne ionisierende Strahlung. Beispiel: In der Abdomensonographie zeigte sich eine Cholezystolithiasis."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Computertomographie (CT)",
+  "back": "Schnittbildverfahren mit Röntgenstrahlen, daher mit Strahlenbelastung. Beispiel: Die CT des Thorax ergab keinen Hinweis auf eine Lungenembolie."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Magnetresonanztomographie (MRT)",
+  "back": "Schnittbildverfahren mit Magnetfeld und Radiowellen, ohne Röntgenstrahlung. Beispiel: Die MRT der Lendenwirbelsäule zeigte einen Bandscheibenvorfall."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Szintigraphie",
+  "back": "Funktionsbildgebung mit schwach radioaktiven Tracern. Beispiel: Die Szintigraphie ergab einen kalten Knoten in der Schilddrüse."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Koronarangiographie",
+  "back": "Darstellung der Herzkranzgefäße über einen Katheter mit Kontrastmittel. Beispiel: In der Koronarangiographie fand sich eine hochgradige Stenose der RIVA."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "ST-Hebung im EKG",
+  "back": "Hinweis auf einen akuten Myokardinfarkt, wenn sie in benachbarten Ableitungen auftritt. Beispiel: Das EKG zeigte eine ST-Hebung in den Ableitungen II, III und aVF."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Gastroskopie (ÖGD)",
+  "back": "Spiegelung von Speiseröhre, Magen und Zwölffingerdarm. Beispiel: Bei der Gastroskopie wurde ein Ulcus duodeni nachgewiesen."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Koloskopie",
+  "back": "Spiegelung des Dickdarms nach gründlicher Darmreinigung. Beispiel: Bei der Koloskopie wurden zwei Polypen abgetragen."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Lumbalpunktion",
+  "back": "Entnahme von Liquor aus dem Spinalkanal der Lendenwirbelsäule. Beispiel: Die Lumbalpunktion diente dem Ausschluss einer Meningitis."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Biopsie",
+  "back": "Entnahme einer Gewebeprobe zur histologischen Untersuchung. Beispiel: Die Biopsie bestätigte ein Adenokarzinom."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Diuretikum",
+  "back": "Medikament, das die Ausscheidung von Wasser und Salzen über die Nieren erhöht. Beispiel: Zur Entwässerung erhielt er Furosemid intravenös."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Antikoagulans",
+  "back": "Gerinnungshemmendes Medikament zur Vorbeugung von Thrombosen und Embolien. Beispiel: Wegen Vorhofflimmerns wird die Patientin antikoaguliert."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Protonenpumpenhemmer (PPI)",
+  "back": "Hemmt die Magensäureproduktion und schützt die Schleimhaut. Beispiel: Zusätzlich zur Therapie erhielt sie Pantoprazol 40 mg."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Betablocker",
+  "back": "Senkt Herzfrequenz, Blutdruck und Sauerstoffbedarf des Herzens. Beispiel: Nach dem Infarkt wurde ein Betablocker angesetzt."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "ACE-Hemmer",
+  "back": "Blutdrucksenker und Herzschutz, mit Reizhusten als typischer Nebenwirkung. Beispiel: Wegen Reizhustens wurde Ramipril durch ein Sartan ersetzt."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Statin",
+  "back": "Cholesterinsenker, der die Cholesterinsynthese der Leber hemmt. Beispiel: Zur Sekundärprophylaxe wurde Atorvastatin verordnet."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Röntgen-Thorax",
+  "back": "Röntgenaufnahme des Brustkorbs, meist in zwei Ebenen, zeigt Lunge, Herzsilhouette und Pleura. Beispiel: Im Röntgen-Thorax zeigte sich eine Verschattung im rechten Unterlappen."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "i.v., s.c., p.o., i.m.",
+  "back": "Applikationswege: intravenös, subkutan, per os (oral), intramuskulär. Beispiel: Das Antibiotikum wird zunächst i.v. verabreicht, später p.o."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Indikation",
+  "back": "Grund für den Einsatz einer Maßnahme oder eines Medikaments. Beispiel: Die Indikation zur Operation besteht bei symptomatischen Gallensteinen."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Kontraindikation",
+  "back": "Umstand, der die Anwendung einer Maßnahme verbietet. Beispiel: Eine bekannte Penicillinallergie ist eine Kontraindikation."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Wechselwirkung (Interaktion)",
+  "back": "Gegenseitige Beeinflussung zweier Wirkstoffe. Beispiel: Zwischen Marcumar und vielen Antibiotika bestehen relevante Wechselwirkungen."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Appendektomie",
+  "back": "Operative Entfernung des Wurmfortsatzes. Beispiel: Nach der laparoskopischen Appendektomie war der Verlauf komplikationslos."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Cholezystektomie",
+  "back": "Entfernung der Gallenblase, meist bei Gallensteinleiden. Beispiel: Die Cholezystektomie erfolgte elektiv."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Laparoskopie",
+  "back": "Minimalinvasive Operation oder Spiegelung des Bauchraums über kleine Schnitte. Beispiel: Die Hernie wurde laparoskopisch versorgt."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Anastomose",
+  "back": "Operative Verbindung zweier Hohlorgane, etwa von Darmabschnitten. Beispiel: Nach der Resektion wurde eine End-zu-End-Anastomose angelegt."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "progredient versus regredient",
+  "back": "Fortschreitend versus rückläufig. Beispiel: Die Raumforderung ist progredient, die Entzündung regredient."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "rezidivierend",
+  "back": "Wiederkehrend, immer wieder auftretend. Beispiel: Die Patientin leidet unter rezidivierenden Harnwegsinfekten."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Remission",
+  "back": "Rückgang der Krankheitszeichen, im Idealfall nicht mehr nachweisbar. Beispiel: Nach der Therapie besteht eine komplette Remission."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Prognose",
+  "back": "Vorhersage des voraussichtlichen Krankheitsverlaufs. Beispiel: Die Prognose ist bei frühzeitiger Therapie günstig."
+ },
+ {
+  "domain": "wortschatz_diagnostik_therapie",
+  "front": "Procedere",
+  "back": "Weiteres geplantes Vorgehen. Beispiel: Procedere: Kontrolle in vier Wochen und Fortführung der Medikation."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Welche Reihenfolge hat ein Arztbrief?",
+  "back": "Diagnosen, Anamnese, Befund, Verlauf, Therapie, Procedere und Medikation, dann Grußformel. Beispiel: Auf die Diagnoseliste folgt die kurze Anamnese."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Zeitform im Verlauf",
+  "back": "Präteritum für abgeschlossene Ereignisse. Beispiel: Unter der Therapie besserte sich die Atemnot."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Zeitform im Befund",
+  "back": "Präsens für Zustände bei Untersuchung. Beispiel: Die Lunge ist auskultatorisch frei."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Anrede, wenn der Name der Empfängerin nicht bekannt ist",
+  "back": "Sehr geehrte Frau Kollegin, sehr geehrter Herr Kollege, oder Sehr geehrte Damen und Herren, Beispiel: Sehr geehrte Damen und Herren, wir berichten über Ihren Patienten."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Familienanamnese im Arztbrief",
+  "back": "Erkrankungen naher Verwandter mit Verwandtschaftsgrad und Alter bei Erkrankung. Beispiel: Vater: Myokardinfarkt mit 55 Jahren, Mutter: Diabetes mellitus Typ 2."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Sozialanamnese im Arztbrief",
+  "back": "Beruf, Wohnsituation, Nikotin und Alkohol, soweit für die Behandlung relevant. Beispiel: Altenpflegerin im Schichtdienst, lebt allein, Exraucherin seit vier Jahren."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "i. v.",
+  "back": "Intravenös, also in die Vene. Beispiel: Metamizol 1 g i. v. bei Bedarf."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Schema 1-0-1",
+  "back": "Morgens eine Dosis, mittags keine, abends eine Dosis. Beispiel: Bisoprolol 5 mg 1-0-1."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Hauptdiagnose",
+  "back": "Die Diagnose, die den Aufenthalt hauptsächlich veranlasst hat. Beispiel: Akuter Myokardinfarkt als Hauptdiagnose."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Nebendiagnose",
+  "back": "Zusätzliche Erkrankung, die Behandlung oder Verlauf beeinflusst. Beispiel: Arterielle Hypertonie als Nebendiagnose."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Entlassmedikation im Arztbrief",
+  "back": "Alle bei der Entlassung verordneten Medikamente mit Wirkstoff, Dosis und Einnahmeschema, Änderungen werden gekennzeichnet. Beispiel: Neu: Apixaban 5 mg 1-0-1, abgesetzt: Ibuprofen."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Grußformel und Unterschrift im Arztbrief",
+  "back": "Am Briefende steht eine kollegiale Grußformel, danach Name und Funktion des Verfassers. Beispiel: Mit freundlichen kollegialen Grüßen, Dr. Anna Berger, Oberärztin."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Aufgrund + Genitiv",
+  "back": "Aufgrund verlangt den Genitiv. Beispiel: Aufgrund der Niereninsuffizienz wurde die Dosis reduziert."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Wegen + Genitiv",
+  "back": "In der Schriftsprache steht wegen mit Genitiv. Beispiel: Wegen des Fiebers wurde die Antibiose gewechselt."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Obwohl",
+  "back": "Konnektor für einen Gegensatz zur Erwartung. Beispiel: Obwohl der Patient fieberte, wurde operiert."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Passiv im Präteritum",
+  "back": "wurde plus Partizip II. Beispiel: Der Patient wurde stationär aufgenommen."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Konjunktiv I",
+  "back": "Indirekte Rede, etwa bei Patientenaussagen. Beispiel: Die Patientin gab an, sie habe Fieber."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Konjunktiv II für Empfehlungen",
+  "back": "Wäre oder würde drückt eine zurückhaltende Empfehlung aus. Beispiel: Eine Kontrolle wäre sinnvoll."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Wir bitten um",
+  "back": "Höfliche Bitte im Arztbrief. Beispiel: Wir bitten um Kontrolle des Kaliums in einer Woche."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Kopie an",
+  "back": "Nennt weitere Empfänger des Briefs. Beispiel: Kopie an: Dr. Weber, Hausarzt."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Anlagen",
+  "back": "Dem Brief beigefügte Unterlagen. Beispiel: Anlagen: EKG, Laborbefunde."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Seitenangabe",
+  "back": "Seite immer ausdrücklich nennen, rechts oder links. Beispiel: Fraktur des linken Radius."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Unauffällig",
+  "back": "Kein pathologischer Befund bei der Untersuchung. Beispiel: Abdomen weich, unauffällig."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Afebril",
+  "back": "Ohne Fieber. Beispiel: Der Patient war während des Aufenthalts afebril."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Kompensiert",
+  "back": "Funktionsstörung ist ausgeglichen, keine akute Verschlechterung. Beispiel: Die Herzinsuffizienz war kompensiert."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Kein Anhalt für",
+  "back": "Keine Hinweise auf die genannte Erkrankung. Beispiel: Kein Anhalt für eine Infektion."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Packungsjahre",
+  "back": "Packungen pro Tag mal Jahre des Rauchens. Beispiel: Zwei Packungen über 15 Jahre ergeben 30 Packungsjahre."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "BMI",
+  "back": "Gewicht in Kilogramm geteilt durch Körpergröße in Metern zum Quadrat. Beispiel: 90 kg bei 1,80 m ergeben etwa 27,8."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Bei Bedarf",
+  "back": "Gabe nur bei Bedarf, mit Einzeldosis und Tageshöchstmenge. Beispiel: Paracetamol 500 mg, maximal viermal täglich."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Rücksprache",
+  "back": "Absprache mit einer Person. Beispiel: Nach Rücksprache mit dem Oberarzt wurde die Dosis angepasst."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Wiedervorstellung",
+  "back": "Erneute Vorstellung des Patienten in der Klinik. Beispiel: Wiedervorstellung in der Ambulanz in vier Wochen."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Zur Anwendung kommen",
+  "back": "Funktionsverbgefüge für angewendet werden. Beispiel: Die Antibiose kam über sieben Tage zur Anwendung."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Betreffzeile",
+  "back": "Nennt Patientenname, Geburtsdatum und Aufenthaltszeitraum. Beispiel: Betreff: Herr Müller, geb. 12.03.1960, stationär 3. bis 9. März."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Aufklärung dokumentieren",
+  "back": "Aufklärung und Einwilligung knapp und eindeutig festhalten. Beispiel: Die Patientin wurde über Risiken aufgeklärt und stimmte zu."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Schweigepflicht",
+  "back": "Arztbriefe nur an berechtigte Empfänger oder mit Einwilligung des Patienten senden. Beispiel: Keine Weitergabe an den Arbeitgeber."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Entlassung gegen ärztlichen Rat",
+  "back": "Sachlich dokumentieren, dass über Risiken aufgeklärt wurde. Beispiel: Der Patient verließ die Klinik auf eigenen Wunsch."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Verlegungsbrief",
+  "back": "Enthält Diagnosen, Befunde, Medikation und Verlegungsgrund. Beispiel: Verlegung zur invasiven Diagnostik."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Nominalstil",
+  "back": "Verben werden als Nomen ausgedrückt. Beispiel: Nach der Gabe des Medikaments besserten sich die Schmerzen."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Allergien im Arztbrief",
+  "back": "Allergien und Unverträglichkeiten werden ausdrücklich mit der Reaktion genannt, damit der Weiterbehandler sie sofort findet. Beispiel: Penicillinallergie (Exanthem)."
+ },
+ {
+  "domain": "arztbrief_schreiben",
+  "front": "Laborwert angeben",
+  "back": "Wert, Einheit, Zeitpunkt und Referenz nennen. Beispiel: CRP 148 mg/l bei Aufnahme (Referenz unter 5)."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Anrede an unbekannte Oberärztin",
+  "back": "Sehr geehrte Frau Dr. Müller, mit Titel und Nachname. Beispiel: Sehr geehrte Frau Dr. Müller, ich bitte um ein internistisches Konsil."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Anrede an Kollegen, mit denen man per Du ist",
+  "back": "Liebe Anna oder Lieber Tim, freundlich und respektvoll. Beispiel: Lieber Tim, danke für deine schnelle Rückmeldung."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Konsilanfrage: sinnvoller Aufbau",
+  "back": "Anlass, Kurzanamnese, relevante Befunde, konkrete Frage, Dringlichkeit, Dank. Beispiel: Bitte um Beurteilung, ob eine Indikation zur Endoskopie besteht."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Wie telefonisch besprochen",
+  "back": "Wendung zum Bezug auf ein vorheriges Telefonat. Beispiel: Wie telefonisch besprochen, sende ich Ihnen die Unterlagen zu."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Im Anhang finden Sie",
+  "back": "Höflicher Hinweis auf beigefügte Dokumente. Beispiel: Im Anhang finden Sie den aktuellen Laborbefund."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Ich wende mich an Sie, weil",
+  "back": "Einleitung, die den Anlass der Nachricht nennt. Beispiel: Ich wende mich an Sie, weil der Patient eine Verlegung benötigt."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Bezugnehmend auf",
+  "back": "Wendung mit Akkusativ, die auf eine frühere Nachricht verweist. Beispiel: Bezugnehmend auf Ihre E-Mail vom 3. März teile ich Ihnen mit, dass der Befund vorliegt."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Ich bitte um Ihre Einschätzung",
+  "back": "Höfliche Bitte um ein Fachurteil. Beispiel: Ich bitte um Ihre Einschätzung zur weiteren Therapie."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Könnten Sie bitte",
+  "back": "Konjunktiv II als Höflichkeitsform für Bitten. Beispiel: Könnten Sie sich den Patienten bitte heute noch ansehen?"
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Ich wäre Ihnen dankbar, wenn",
+  "back": "Höfliche, indirekte Bitte, oft mit Frist. Beispiel: Ich wäre Ihnen dankbar, wenn Sie mich bis 16 Uhr zurückrufen könnten."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Mit freundlichen kollegialen Grüßen",
+  "back": "Übliche Grußformel zwischen Ärztinnen und Ärzten. Beispiel: Mit freundlichen kollegialen Grüßen, Dr. Paul Berger."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Bitte um Verständnis",
+  "back": "Höfliche Wendung, wenn man um Nachsicht bittet. Beispiel: Wegen der hohen Auslastung bitten wir um Verständnis für die Verzögerung."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Leider kann ich nicht teilnehmen",
+  "back": "Höfliche Absage mit Bedauern. Beispiel: Leider kann ich am Mittwoch nicht teilnehmen, könnten wir verschieben?"
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Nominalstil in E-Mails",
+  "back": "Nebensätze werden durch Substantive ersetzt und wirken formeller. Beispiel: Nach Abschluss der Diagnostik erfolgt die Verlegung."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Pseudonymisierung bei Konsilanfragen",
+  "back": "Initialen oder Geburtsjahr statt Vollname schützen die Identität. Beispiel: Patient K., 74 Jahre, Station 3."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Schweigepflicht in E-Mails",
+  "back": "Patientendaten nur über gesicherte Wege senden, nicht unverschlüsselt. Beispiel: Befunde bitte über das sichere Klinikportal versenden."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Verlegungsanfrage: Pflichtangaben",
+  "back": "Ziel, Zeitpunkt, Grund, Zustand und Betreuungsbedarf. Beispiel: Verlegung heute Nachmittag wegen stabiler Hämodynamik auf die Normalstation."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Betreffzeile einer Konsilanfrage",
+  "back": "Enthält Fachrichtung, Anlass und pseudonymisierte Patientendaten. Beispiel: Kardiologisches Konsil, Patient P., 62 J., Verdacht auf Vorhofflimmern."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Dringlichkeit höflich ausdrücken",
+  "back": "Frist und Begründung nennen. Beispiel: Da der Patient morgen entlassen wird, bitte ich um eine Rückmeldung bis heute Abend."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Diensttausch per E-Mail anfragen",
+  "back": "Konkrete Daten nennen, höflich fragen und dem Gegenüber die Wahl lassen. Beispiel: Wärst du bereit, meinen Dienst am Samstag, dem 9., gegen deinen am 16. zu tauschen?"
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Erinnerung an eine unbeantwortete Anfrage",
+  "back": "Freundlich und ohne Vorwurf formulieren. Beispiel: Ich erlaube mir, freundlich an meine Anfrage vom Montag zu erinnern."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "CC in klinischen E-Mails",
+  "back": "Kopie an weitere Beteiligte, die informiert, aber nicht zum Handeln aufgefordert werden. Beispiel: CC: Oberärztin Dr. Klein."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Konstruktive Kritik schriftlich äußern",
+  "back": "Problem sachlich beschreiben und gemeinsame Lösung anbieten. Beispiel: Mir ist aufgefallen, dass Befunde verspätet eintreffen, könnten wir den Ablauf verbessern?"
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Abwesenheitsnotiz",
+  "back": "Enthält Zeitraum, Vertretung und deren Erreichbarkeit, keine Patientendaten. Beispiel: Bis zum 16. August vertritt mich Dr. Weber, Telefon 5521."
+ },
+ {
+  "domain": "email_kollegen",
+  "front": "Register: Du und Sie unter Kollegen",
+  "back": "Zunächst siezen, bis die ranghöhere oder ältere Person das Du anbietet. Beispiel: Wenn Sie möchten, können wir uns gern duzen."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "RR",
+  "back": "Blutdruck, nach Riva-Rocci. Beispiel: RR 130/80 mmHg bei Aufnahme."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "HF",
+  "back": "Herzfrequenz pro Minute. Beispiel: HF 92/min, rhythmisch."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "SpO2",
+  "back": "Periphere Sauerstoffsättigung des Blutes. Beispiel: SpO2 96 % unter Raumluft."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "AZ und EZ",
+  "back": "Allgemeinzustand und Ernährungszustand. Beispiel: AZ reduziert, EZ adipös."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Tbl., Amp., Supp.",
+  "back": "Tbl.: Tablette. Amp.: Ampulle. Supp.: Suppositorium, also Zäpfchen. Beispiel: Paracetamol 1000 mg Supp. b. B."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Pflegebericht objektiv schreiben",
+  "back": "Beobachtbare Tatsachen und wörtliche Aussagen des Patienten notieren, keine Wertung. Beispiel: Pat. lehnt Mobilisation ab, nennt Schmerzen NRS 7."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "DD",
+  "back": "Differenzialdiagnose. Beispiel: DD Gastritis, Ulkus, Pankreatitis."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "b. B.",
+  "back": "bei Bedarf. Beispiel: Metamizol 500 mg p. o. b. B., max. 4 x täglich."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "p. o., i. v., s. c., i. m.",
+  "back": "Applikationswege: oral, intravenös, subkutan, intramuskulär. Beispiel: Heparin s. c., Ceftriaxon i. v."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Infusionsrate berechnen",
+  "back": "Volumen geteilt durch Laufzeit in Stunden. Beispiel: 500 ml über 4 Stunden ergeben 125 ml pro Stunde."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Dosierungsschema 0-0-0-1",
+  "back": "Nur zur Nacht, also die vierte Gabe des Tages. Beispiel: Zolpidem 5 mg 0-0-0-1."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "o. B.",
+  "back": "ohne Befund, die Untersuchung war unauffällig. Beispiel: Abdomen weich, o. B."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Telegrammstil",
+  "back": "Knappe Dokumentation ohne Artikel und Hilfsverben. Beispiel: Pat. wach, orientiert, Schmerzen NRS 3."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "NRS",
+  "back": "Numerische Ratingskala für Schmerz, 0 bis 10. Beispiel: Schmerzen NRS 6 in Ruhe."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Glasgow Coma Scale",
+  "back": "Skala für die Bewusstseinslage mit 3 bis 15 Punkten. Beispiel: GCS 15, voll orientiert."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Braden-Skala",
+  "back": "Einschätzung des Dekubitusrisikos, niedrige Punktzahl bedeutet hohes Risiko. Beispiel: Braden 12, Wechsellagerung angeordnet."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Flüssigkeitsbilanz",
+  "back": "Einfuhr minus Ausfuhr in 24 Stunden. Beispiel: Einfuhr 2000 ml, Ausfuhr 1500 ml, Bilanz plus 500 ml."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "ICD-10-GM",
+  "back": "Deutsche Modifikation der internationalen Diagnosenklassifikation. Beispiel: I21 Akuter Myokardinfarkt."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "OPS",
+  "back": "Operationen- und Prozedurenschlüssel für durchgeführte Eingriffe. Beispiel: Kodierung einer Appendektomie für die Abrechnung."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Entlassung gegen ärztlichen Rat dokumentieren",
+  "back": "Risikoaufklärung, Ablehnung des Patienten und seine Unterschrift festhalten. Beispiel: Pat. verlässt die Klinik auf eigenen Wunsch, Risiken wurden erläutert."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Entlassbrief",
+  "back": "Dokument für den Weiterbehandler mit Diagnosen, Verlauf, Medikation und Empfehlungen. Beispiel: Der Entlassbrief ging an den Hausarzt."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Entlassmanagement",
+  "back": "Organisation der Weiterversorgung nach dem Krankenhaus. Beispiel: Pflegedienst und Heilmittel wurden vor der Entlassung organisiert."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Medikationsplan",
+  "back": "Plan mit Wirkstoff, Stärke, Form, Dosierung und Einnahmegrund. Beispiel: Anspruch bei dauerhaft mindestens drei Medikamenten."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Aufklärungsbogen",
+  "back": "Dokumentation von Risiken, Alternativen und Einwilligung. Beispiel: Die Patientin unterschrieb nach dem Gespräch den Bogen."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Widerruf der Einwilligung",
+  "back": "Jederzeit, ohne Begründung und formlos möglich. Beispiel: Die Patientin widerrief ihre Einwilligung am Morgen der Operation."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Mutmaßlicher Wille",
+  "back": "Maßgeblich bei einwilligungsunfähigen Notfallpatienten. Beispiel: Der Wille wurde aus früheren Äußerungen abgeleitet."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Aufbewahrungsfrist der Patientenakte",
+  "back": "Zehn Jahre nach Behandlungsabschluss, sofern keine längere Frist gilt. Beispiel: Die Akte bleibt zehn Jahre im Archiv."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Berichtigung eines Eintrags",
+  "back": "Der ursprüngliche Inhalt muss lesbar bleiben, die Änderung erhält Datum. Beispiel: Fehlerhafte Dosis durchgestrichen und neu eingetragen."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Einsichtsrecht",
+  "back": "Patienten dürfen ihre Akte grundsätzlich unverzüglich einsehen. Beispiel: Er forderte eine Kopie der Akte an."
+ },
+ {
+  "domain": "dokumentation_befundsprache",
+  "front": "Pflegeüberleitung",
+  "back": "Übergabe der pflegerischen Informationen an Weiterversorger. Beispiel: Der Überleitungsbogen ging an die Sozialstation."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Redemittel: Wie begrüßt man einen Patienten im Erstgespräch höflich?",
+  "back": "„Guten Tag, Frau Becker, mein Name ist Dr. Koch. Nehmen Sie bitte Platz.“ Danach folgt die offene Frage: „Was führt Sie zu mir?“"
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie lautet eine offene Einstiegsfrage?",
+  "back": "„Was führt Sie heute zu mir?“ oder „Erzählen Sie mir bitte, was Sie beschäftigt.“ Offene Fragen lassen den Patienten frei berichten."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Was ist eine geschlossene Frage?",
+  "back": "Eine Frage mit Ja/Nein oder vorgegebenen Antworten. Beispiel: „Haben Sie Fieber?“ Sie dient der gezielten Klärung."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Redemittel: Wie zeigt man Verständnis für die Angst eines Patienten?",
+  "back": "„Das kann ich gut verstehen.“ oder „Ich sehe, dass Sie das beschäftigt.“ Danach nachfragen: „Was macht Ihnen am meisten Sorge?“"
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie kündigt man eine körperliche Untersuchung an?",
+  "back": "„Ich würde Sie jetzt gern untersuchen. Bitte machen Sie den Oberkörper frei.“ Zweck und Handlung werden genannt."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie bittet man höflich um eine Blutentnahme?",
+  "back": "„Dürfte ich Ihnen jetzt Blut abnehmen? Es piekst kurz.“ Der Konjunktiv II macht die Bitte höflich."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Was bedeutet „Wegweiser“ im Gespräch?",
+  "back": "Ein Satz, der die nächste Phase ankündigt. Beispiel: „Jetzt würde ich gern zu Ihrer Vorgeschichte kommen.“"
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie fasst man das Gehörte zusammen?",
+  "back": "„Wenn ich Sie richtig verstehe, haben Sie seit drei Wochen Druck auf der Brust bei Belastung.“ Der Patient kann bestätigen oder korrigieren."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Was ist „Teach-back“?",
+  "back": "Der Patient wiederholt in eigenen Worten, was er tun soll. Beispiel: „Wie werden Sie die Tabletten zu Hause nehmen?“"
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie leitet man eine schlechte Nachricht ein?",
+  "back": "„Leider habe ich keine guten Nachrichten für Sie. Möchten Sie, dass ich sie jetzt mitteile?“ Dann folgen kurze, klare Sätze und Pausen."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Welche Anrede ist im Erstgespräch üblich?",
+  "back": "Sie und Nachname, zum Beispiel „Herr Schneider“. Duzen oder Vorname sind unangemessen, „Fräulein“ ist veraltet."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie bittet man den Patienten, Medikamente zu nennen?",
+  "back": "„Könnten Sie mir bitte alle Medikamente nennen, die Sie derzeit einnehmen, auch frei verkäufliche?“"
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie fragt man nach Allergien?",
+  "back": "„Haben Sie Allergien oder Unverträglichkeiten, zum Beispiel gegen Medikamente, Pollen oder Nahrungsmittel?“"
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie fragt man nach der Schmerzintensität?",
+  "back": "„Wie stark ist der Schmerz auf einer Skala von null bis zehn, wobei zehn der schlimmste vorstellbare Schmerz ist?“"
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie reagiert man, wenn man etwas nicht sicher weiß?",
+  "back": "„Das kann ich Ihnen jetzt nicht sicher sagen. Ich kläre es und melde mich bei Ihnen.“ Ehrlichkeit stärkt Vertrauen."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie erklärt man Fachbegriffe laienverständlich?",
+  "back": "Fachwort plus Umschreibung: „Die Koronarien, also die Herzkranzgefäße, sind verengt.“ So bleibt der Patient informiert."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Was gehört zu einer Aufklärung vor einem Eingriff?",
+  "back": "Ablauf, Nutzen, Risiken, Alternativen und die Möglichkeit, Fragen zu stellen und die Einwilligung zu widerrufen."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie fragt man nach der Sozialanamnese?",
+  "back": "„Wo wohnen Sie, wer unterstützt Sie im Alltag, und welchen Beruf üben Sie aus?“"
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie formuliert man eine Empfehlung höflich?",
+  "back": "„Ich würde Ihnen empfehlen, mehr zu trinken.“ oder „Es wäre gut, wenn Sie …“ Der Konjunktiv II wirkt beratend."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie spricht man mit einem schwerhörigen Patienten?",
+  "back": "Langsam, deutlich, mit Blickkontakt und Wiederholung wichtiger Punkte. Nicht schreien."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Was ist Shared Decision Making?",
+  "back": "Arzt und Patient treffen die Behandlungsentscheidung gemeinsam. Der Arzt erklärt Optionen, der Patient äußert Präferenzen."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie geht man mit einem verärgerten Patienten um?",
+  "back": "Gefühl benennen, entschuldigen, Sachlage klären: „Es tut mir leid, dass Sie warten mussten. Was ist passiert?“"
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie fragt man nach Suizidgedanken?",
+  "back": "Direkt und ruhig: „Haben Sie in letzter Zeit daran gedacht, sich das Leben zu nehmen?“ Die Frage erhöht das Risiko nicht."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Was ist „aktives Zuhören“?",
+  "back": "Blickkontakt, Nicken, kurze Bestätigungen und Nachfragen. Es zeigt Interesse und Verständnis."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie schließt man ein Gespräch ab?",
+  "back": "Zusammenfassung der Absprachen, Warnzeichen nennen, Folgetermin vereinbaren: „Wenn Fieber auftritt, kommen Sie bitte sofort.“"
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Was bedeutet Schweigepflicht für das Gespräch?",
+  "back": "Informationen dürfen ohne Einwilligung nicht an Dritte weitergegeben werden, zum Beispiel an den Arbeitgeber oder Nachbarn."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie erklärt man Wahrscheinlichkeiten verständlich?",
+  "back": "Mit natürlichen Häufigkeiten: „Bei sieben von zehn Patienten wirkt die Behandlung“ statt „Ansprechrate 70 Prozent“."
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie geht man mit Scham bei Untersuchungen um?",
+  "back": "Privatsphäre sichern, Vorgehen erklären und nur notwendige Körperteile entkleiden lassen. Beispiel: „Sie müssen sich nur oben frei machen.“"
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie zeigt man Respekt vor einer abgelehnten Behandlung?",
+  "back": "„Das ist Ihre Entscheidung. Ich erkläre noch einmal die Folgen und mögliche Alternativen, und Sie können jederzeit zurückkommen.“"
+ },
+ {
+  "domain": "arzt_patienten_gespraech",
+  "front": "Wie bedankt man sich beim Patienten für das Gespräch?",
+  "back": "„Vielen Dank für Ihr Vertrauen und Ihre offenen Worte.“ Danach folgen Verabschiedung und Hinweis auf den nächsten Termin."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Was bedeutet SBAR?",
+  "back": "Situation, Background (Hintergrund), Assessment (Einschätzung), Recommendation (Empfehlung): Struktur für Übergaben und Telefonate. Beispiel: S: Patient mit akuter Dyspnoe."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "S in SBAR",
+  "back": "Situation: Wer ruft an, wer ist der Patient, was ist das aktuelle Problem. Beispiel: Hier Dr. Weber, Station 3, Herr Maier hat akute Atemnot."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "B in SBAR",
+  "back": "Background: relevante Vorgeschichte, Diagnosen, Medikation, Allergien. Beispiel: Er hat COPD und wurde gestern aufgenommen."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "A in SBAR",
+  "back": "Assessment: Ihre Einschätzung des Problems. Beispiel: Ich vermute eine akute Exazerbation."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "R in SBAR",
+  "back": "Recommendation: Was soll geschehen, Bitte an den Gesprächspartner. Beispiel: Bitte kommen Sie in den nächsten zehn Minuten."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Read-back",
+  "back": "Der Empfänger wiederholt Dosis, Wert oder Anordnung laut. Beispiel: Ich wiederhole: 40 mg Furosemid intravenös."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Höfliche Bitte um Konsil",
+  "back": "Könnten Sie sich den Patienten bitte ansehen? Beispiel: Könnten Sie heute noch ein kardiologisches Konsil durchführen?"
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Rückfrage, wenn etwas unklar ist",
+  "back": "Entschuldigung, können Sie das bitte wiederholen? Beispiel: Können Sie die Dosis noch einmal nennen?"
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Zeit gewinnen im Gespräch",
+  "back": "Einen Moment bitte, ich sehe kurz nach. Beispiel: Einen Moment, ich prüfe die Akte."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Verdacht vorsichtig äußern",
+  "back": "Am ehesten, vermutlich, spricht für. Beispiel: Das spricht am ehesten für eine Pneumonie."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Sichere Aussage mit Befund",
+  "back": "Es zeigt sich, es besteht, der Befund beweist. Beispiel: Es besteht ein Pleuraerguss rechts."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Unterschied Verdachtsdiagnose und Differenzialdiagnose",
+  "back": "Verdachtsdiagnose: wahrscheinlichste Annahme. Differenzialdiagnosen: mögliche Alternativen. Beispiel: V. a. Appendizitis, DD Ureterstein."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Kritischer Laborwert",
+  "back": "Ein Wert, der sofortiges Handeln erfordert und telefonisch gemeldet wird. Beispiel: Kalium 6,9 mmol/l."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Gesprächsende in der Übergabe",
+  "back": "Fragen? Wurde alles verstanden? Beispiel: Habe ich etwas vergessen, gibt es Rückfragen?"
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Siezen und Anrede unter Kollegen",
+  "back": "Im Krankenhaus wird meist gesiezt oder per Du auf Wunsch. Beispiel: Frau Kollegin, darf ich Sie kurz sprechen?"
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Register im Arzt-Arzt-Gespräch",
+  "back": "Fachsprachlich, knapp, sachlich, höflich. Beispiel: Der Patient ist kardiopulmonal kompensiert."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Dank und Rückmeldung nach einem Konsil",
+  "back": "Dank, Zusage der Umsetzung und Rückmeldeplan nennen. Beispiel: Vielen Dank für Ihre Einschätzung, ich setze die Empfehlung um und melde mich bei Veränderungen."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Blutkulturen vor Antibiotikagabe",
+  "back": "Erst Kulturen abnehmen, dann das Antibiotikum beginnen, soweit der Zustand es erlaubt, weil Erreger sonst oft nicht anwachsen. Beispiel: Bitte Blutkulturen abnehmen, bevor das Antibiotikum beginnt."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Sauerstoffsättigung einordnen",
+  "back": "Etwa 95 Prozent und höher unter Raumluft gelten als normal, niedrigere Werte erfordern Abklärung. Beispiel: SpO2 96 Prozent unter Raumluft, keine Sauerstoffgabe nötig."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Hintergrundinformation einer Übergabe",
+  "back": "Alter, Vorerkrankungen, Eingriffe, Medikamente, Allergien. Beispiel: 72 Jahre, KHK, Allergie gegen Penicillin."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Offene Punkte",
+  "back": "Ausstehende Befunde und Aufgaben, die der nächste Dienst übernimmt. Beispiel: Blutkulturen stehen aus."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Vitalparameter",
+  "back": "Blutdruck, Puls, Atemfrequenz, Temperatur, Sauerstoffsättigung. Beispiel: RR 120 zu 80, Puls 72, SpO2 97 Prozent."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Allgemeinzustand (AZ)",
+  "back": "Der Gesamteindruck des Patienten, zum Beispiel gut, reduziert, stark reduziert. Beispiel: AZ reduziert."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Hämodynamik",
+  "back": "Kreislaufverhältnisse: Blutdruck, Herzfrequenz, Perfusion. Beispiel: Der Patient ist hämodynamisch instabil."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Telefonische Voranmeldung Rettungsdienst",
+  "back": "Alter, Geschlecht, Leitsymptom, Vitalwerte, Maßnahmen, Ankunftszeit. Beispiel: 55-jähriger Mann, Thoraxschmerz, Ankunft in zehn Minuten."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Medikationsangabe vollständig",
+  "back": "Wirkstoff, Dosis, Weg, Zeit. Beispiel: Ondansetron 4 mg i. v. um 14 Uhr."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Patientenidentifikation",
+  "back": "Mindestens zwei Merkmale: Name und Geburtsdatum. Beispiel: Herr Schmidt, geboren am 5. Mai 1950."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Interdisziplinäre Fallbesprechung",
+  "back": "Besprechung eines Falls durch mehrere Fachgebiete. Beispiel: Tumorboard mit Onkologie, Chirurgie und Strahlentherapie."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Verlegungsbrief mündlich",
+  "back": "Kurze Zusammenfassung von Diagnose, Therapie und offenen Fragen beim Telefonat. Beispiel: Wir verlegen wegen Sepsis auf die Intensivstation."
+ },
+ {
+  "domain": "arzt_arzt_gespraech",
+  "front": "Eskalation bei Verschlechterung",
+  "back": "Frühzeitig den Oberarzt oder Dienstarzt informieren. Beispiel: Bei fallender Sättigung sofort den Oberarzt rufen."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Fallvorstellung: übliche Reihenfolge",
+  "back": "Alter und Geschlecht, Leitsymptom, Vorerkrankungen und Medikation, Befunde, Verdachtsdiagnose, Plan. Beispiel: Ich stelle einen 58-jährigen Patienten mit Brustschmerzen vor."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Eröffnung einer Fallvorstellung",
+  "back": "Ich stelle Ihnen einen ...-jährigen Patienten vor, der sich mit ... vorgestellt hat. Sachlich, mit Alter und Leitsymptom."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Verdachtsdiagnose formulieren",
+  "back": "Es besteht der Verdacht auf ..., Differenzialdiagnostisch kommt ... in Betracht. Beispiel: Ich denke zunächst an eine Pneumonie."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Unsicherheit ausdrücken",
+  "back": "Das lässt sich noch nicht sicher beurteilen, wahrscheinlich, möglicherweise. Beispiel: Wahrscheinlich handelt es sich um einen viralen Infekt."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Vorschlag zum Procedere",
+  "back": "Ich schlage vor, ... zu ... Beispiel: Ich schlage vor, ein EKG zu schreiben und das Troponin zu bestimmen."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Zusammenfassung zum Schluss",
+  "back": "Zusammenfassend handelt es sich um ... mit Verdacht auf ... Beispiel: Zusammenfassend handelt es sich um eine Patientin mit Verdacht auf Pyelonephritis."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Eigenanamnese",
+  "back": "Frühere Erkrankungen, Operationen, Allergien, Medikation. Beispiel: Als Vorerkrankungen sind eine Hypertonie und ein Diabetes bekannt."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Familienanamnese",
+  "back": "Erkrankungen bei Blutsverwandten. Beispiel: Der Vater ist mit 55 Jahren an einem Schlaganfall verstorben."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Sozialanamnese",
+  "back": "Beruf, Wohnsituation, Nikotin, Alkohol, Drogen. Beispiel: Der Patient raucht seit 25 Jahren 20 Zigaretten täglich."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Z. n. und vorbekannt",
+  "back": "Z. n. bedeutet Zustand nach. Vorbekannt bedeutet schon früher diagnostiziert. Beispiel: Z. n. Cholezystektomie, KHK vorbekannt."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Progredient, regredient, stationär",
+  "back": "Zunehmend, rückläufig, unverändert. Beispiel: Die Beschwerden sind regredient."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "rezidivierend und chronisch",
+  "back": "Rezidivierend: immer wieder auftretend. Chronisch: dauerhaft bestehend. Beispiel: rezidivierende Harnwegsinfekte."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "B-Symptomatik",
+  "back": "Fieber, Nachtschweiß, Gewichtsverlust. Besonders wichtig bei Lymphomen. Beispiel: Eine B-Symptomatik besteht nicht."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Vitalparameter nennen",
+  "back": "Blutdruck, Herzfrequenz, Atemfrequenz, Temperatur, Sättigung mit Einheit. Beispiel: Blutdruck 130 zu 80 mmHg, Herzfrequenz 78 pro Minute."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Elektiv und Notfall",
+  "back": "Elektiv: geplant und nicht dringlich. Notfall: sofortige Behandlung nötig. Beispiel: Die Operation ist elektiv, die Aufnahme erfolgt am Montag."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Laborwerte beschreiben",
+  "back": "Leukozytose, Anämie, erhöhtes CRP, Thrombopenie. Beispiel: Es besteht eine Leukozytose bei erhöhtem CRP."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Ejektionsfraktion",
+  "back": "Pumpfunktion des linken Ventrikels, normal etwa ab 55 Prozent. Beispiel: Die Ejektionsfraktion ist mit 30 Prozent reduziert."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "EKG beschreiben",
+  "back": "Rhythmus, Frequenz, Lagetyp, ST-Strecke. Beispiel: ST-Hebungen in II, III, aVF passen zu einem inferioren Infarkt."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Röntgen-Thorax beschreiben",
+  "back": "Verschattung, Aufhellung, Erguss, Herzgröße. Beispiel: Rechts basal findet sich eine Verschattung mit Aerobronchogramm."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Unauffälligen Befund formulieren",
+  "back": "Das Abdomen ist weich, nicht druckschmerzhaft, ohne Resistenzen, Darmgeräusche regelrecht. Keine Umgangssprache."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Höflicher Widerspruch gegenüber Vorgesetzten",
+  "back": "Dürfte ich einen Punkt anmerken? Hinweis mit Sachinformation, kein Vorwurf. Beispiel: Dürfte ich anmerken, dass eine Allergie bekannt ist?"
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Allergie nennen",
+  "back": "Substanz, Reaktion, weitere Allergien. Beispiel: Es ist eine Allergie gegen Penicillin mit Exanthem bekannt."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Dringlichkeit ausdrücken",
+  "back": "Es besteht dringender Handlungsbedarf. Beispiel: Wegen der Kreislaufinstabilität schlage ich eine sofortige Verlegung vor."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Einweisung und Verlegung",
+  "back": "Einweisung: durch niedergelassene Ärztin oder Arzt. Verlegung: von einer Klinik oder Station in eine andere. Beispiel: Der Patient wurde vom Hausarzt eingewiesen."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Aufnahmegrund im Nominalstil",
+  "back": "Die Aufnahme erfolgte aufgrund ... Beispiel: aufgrund einer progredienten Belastungsdyspnoe."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Schmerzcharakterisierung",
+  "back": "Qualität, Lokalisation, Ausstrahlung, Intensität auf einer Skala, Dauer, Auslöser. Beispiel: Drückender Schmerz, Intensität 7 von 10."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Befund hervorheben",
+  "back": "Auffällig war ..., bemerkenswert ist ... Beispiel: Auffällig war eine einseitige Beinschwellung links."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Telefonische Fallvorstellung bei Konsil",
+  "back": "Gruß, Name, Fachgebiet, Anlass, Alter, Verdachtsdiagnose, Frage. Beispiel: Ich rufe wegen eines 72-jährigen Patienten mit Ileus an."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Zeitform in der mündlichen Vorstellung",
+  "back": "Meist Perfekt für Vergangenes, Präsens für aktuelle Befunde. Beispiel: Der Patient ist gestern gekommen, die Sättigung liegt bei 94 Prozent."
+ },
+ {
+  "domain": "fallvorstellung",
+  "front": "Differenzialdiagnosen einleiten",
+  "back": "Differenzialdiagnostisch kommen ... in Betracht. Beispiel: Differenzialdiagnostisch kommt auch eine Lungenembolie in Betracht."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Schweigepflicht gegenüber Angehörigen",
+  "back": "Informationen dürfen nur mit Einwilligung der einwilligungsfähigen Patientin weitergegeben werden. Beispiel: Ich darf Ihnen ohne das Einverständnis Ihres Vaters keine Auskunft geben."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Laiensprache: Herzinfarkt erklären",
+  "back": "Ein Blutgerinnsel verstopft ein Herzkranzgefäß, dadurch wird ein Teil des Herzmuskels nicht mehr mit Sauerstoff versorgt."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Laiensprache: Thrombose erklären",
+  "back": "Ein Blutgerinnsel in einer Vene, meist im Bein, das den Blutfluss behindert und sich lösen kann."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Laiensprache: Aphasie erklären",
+  "back": "Eine Störung der Sprache nach einer Hirnschädigung. Die Betroffenen verstehen oder finden Worte schlechter, sind aber nicht automatisch verwirrt."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "SPIKES-Protokoll: wofür steht es?",
+  "back": "Ein sechsstufiges Schema zum Überbringen schlechter Nachrichten: Setting, Perception, Invitation, Knowledge, Emotions, Strategy and Summary."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Schlechte Nachrichten: erster Schritt",
+  "back": "Einen ruhigen, ungestörten Rahmen schaffen, sich setzen und Zeit einplanen. Erst danach beginnt das eigentliche Gespräch."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Warnschuss-Satz",
+  "back": "Eine vorsichtige Ankündigung vor der schlechten Nachricht. Beispiel: Ich habe leider keine guten Nachrichten für Sie."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Empathische Reaktion auf Tränen",
+  "back": "Pause lassen, Gefühl benennen und Unterstützung anbieten. Beispiel: Ich sehe, wie sehr Sie das belastet. Nehmen Sie sich Zeit."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Teach-back-Methode",
+  "back": "Die Patienten oder Angehörigen geben das Gehörte mit eigenen Worten wieder. Beispiel: Können Sie mir noch einmal sagen, wie Sie die Tabletten nehmen werden?"
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Einwilligung nach Aufklärung (informed consent)",
+  "back": "Wirksam ist sie nur nach verständlicher, rechtzeitiger Aufklärung durch eine Ärztin oder einen Arzt und bei einwilligungsfähigen Patienten. Ein Formular allein genügt nicht."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Einwilligungsfähigkeit",
+  "back": "Fähigkeit, Art, Bedeutung und Risiken einer Maßnahme zu verstehen und danach zu entscheiden. Wird für jede Entscheidung einzeln beurteilt."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Patientenverfügung",
+  "back": "Schriftliche Festlegung, welche medizinischen Maßnahmen man für den Fall der Einwilligungsunfähigkeit wünscht oder ablehnt. Sie ist verbindlich, wenn sie auf die Situation zutrifft."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Vorsorgevollmacht",
+  "back": "Eine Person erhält das Recht, im Namen der Vollmachtgeberin Entscheidungen zu treffen, zum Beispiel über Behandlungen. Sie macht oft eine gerichtliche Betreuung überflüssig."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Betreuungsverfügung",
+  "back": "Vorsorglicher Wunsch, wer im Bedarfsfall vom Betreuungsgericht als rechtlicher Betreuer bestellt werden soll."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Rechtliche Betreuung",
+  "back": "Das Betreuungsgericht bestellt eine Person, die für Volljährige Aufgaben übernimmt, wenn diese ihre Angelegenheiten krankheitsbedingt nicht selbst regeln können."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Notvertretungsrecht der Ehegatten",
+  "back": "Bei akuter Handlungsunfähigkeit können Ehegatten in Gesundheitsangelegenheiten einander vorübergehend vertreten, längstens für sechs Monate."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Obduktion erklären",
+  "back": "Die klinische Obduktion klärt die Todesursache und setzt in der Regel die Zustimmung des Verstorbenen oder der Angehörigen voraus. Beispiel: Wir würden die Todesursache gern durch eine Obduktion klären, wenn Sie zustimmen."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Pflegegrad",
+  "back": "Einstufung des Unterstützungsbedarfs im Alltag durch die Pflegekasse. Sie bestimmt Leistungen wie Pflegegeld und Pflegesachleistungen."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Anschlussheilbehandlung",
+  "back": "Rehabilitation, die direkt nach dem Krankenhausaufenthalt beginnt, zum Beispiel nach einer Hüft- oder Herzoperation."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Kurzzeitpflege",
+  "back": "Zeitlich begrenzte stationäre Pflege, zum Beispiel nach einem Krankenhausaufenthalt, wenn die häusliche Versorgung noch nicht möglich ist."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Medikationsplan erklären",
+  "back": "Gemeinsam durchgehen, was, wann und wofür genommen wird, welche Präparate neu oder weggefallen sind und worauf zu achten ist."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Aufklärung von Minderjährigen",
+  "back": "Auch Kinder werden altersgerecht informiert. Je nach Einsichtsfähigkeit wirken sie mit, und bei Eingriffen ist meist die Einwilligung der Sorgeberechtigten notwendig."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Dolmetscher beim Aufklärungsgespräch",
+  "back": "Wenn möglich einen professionellen Dolmetscher einsetzen, damit Risiken vollständig und neutral übersetzt werden, nicht durch Angehörige allein."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Deeskalation bei wütenden Angehörigen",
+  "back": "Ruhig bleiben, Sorge anerkennen, Sachstand erklären, nächste Schritte nennen. Beispiel: Ich verstehe, dass das Warten belastend ist."
+ },
+ {
+  "domain": "angehoerigengespraech",
+  "front": "Palliativversorgung: Kernidee",
+  "back": "Lebensqualität steht im Vordergrund, Symptome wie Schmerz und Atemnot werden behandelt, und die Angehörigen werden begleitet. Sie kann früh parallel zur Therapie beginnen."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Suffix -itis",
+  "back": "Bezeichnet eine Entzündung. Beispiel: Die Gastritis ist eine Entzündung der Magenschleimhaut."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Suffix -ektomie",
+  "back": "Chirurgische Entfernung eines Organs. Beispiel: Nach der Cholezystektomie ist die Gallenblase entfernt."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Suffix -tomie",
+  "back": "Operativer Schnitt oder Eröffnung. Beispiel: Die Laparotomie eröffnet die Bauchhöhle."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Suffix -stomie",
+  "back": "Anlage einer künstlichen Öffnung. Beispiel: Bei Kolostomie wird der Dickdarm nach außen geleitet."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Suffix -skopie",
+  "back": "Spiegelung mit einem Instrument. Beispiel: Die Koloskopie untersucht den Dickdarm."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Suffix -pathie",
+  "back": "Allgemeine Erkrankung. Beispiel: Die Neuropathie schädigt Nerven bei Diabetes."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Suffix -ose",
+  "back": "Nicht entzündliche, meist chronische Veränderung. Beispiel: Die Arthrose ist ein Gelenkverschleiß."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Suffix -om",
+  "back": "Geschwulst oder Tumor. Beispiel: Ein Lipom ist ein gutartiger Fettgewebstumor."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Suffix -ämie",
+  "back": "Bezieht sich auf das Blut. Beispiel: Bei Hyperglykämie ist der Blutzucker erhöht."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Suffix -urie",
+  "back": "Bezieht sich auf den Urin. Beispiel: Die Proteinurie zeigt Eiweiß im Urin."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Präfix hyper- und hypo-",
+  "back": "Hyper: zu viel. Hypo: zu wenig. Beispiel: Hypotonie bedeutet niedrigen Blutdruck, Hypertonie hohen."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Präfix brady- und tachy-",
+  "back": "Brady: langsam. Tachy: schnell. Beispiel: Die Tachykardie ist ein schneller Herzschlag."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Präfix a- und an-",
+  "back": "Verneinung, fehlend. Beispiel: Anurie heißt fehlende Harnausscheidung."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Präfix dys-",
+  "back": "Gestört oder erschwert. Beispiel: Dysphagie ist die Schluckstörung."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Präfix poly- und oligo-",
+  "back": "Poly: viel. Oligo: wenig. Beispiel: Polyurie bedeutet viel Urin, Oligurie wenig."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Präfix peri-, intra-, sub-, supra-",
+  "back": "Peri: um herum. Intra: innerhalb. Sub: unter. Supra: oberhalb. Beispiel: Die subkutane Injektion geht unter die Haut."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Präfix hemi-",
+  "back": "Halb, halbseitig. Beispiel: Hemiparese bedeutet eine halbseitige Lähmung."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Präfix para- und tetra-",
+  "back": "Para: beidseits, neben. Tetra: vier. Beispiel: Tetraplegie bedeutet Lähmung aller vier Extremitäten."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Präfix epi- und endo-",
+  "back": "Epi: auf, über. Endo: innen. Beispiel: Die Endoskopie blickt in das Körperinnere."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Wortstamm cardio-",
+  "back": "Bezieht sich auf das Herz. Beispiel: Die Kardiologie ist das Fachgebiet der Herzkrankheiten."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Wortstamm gastro- und entero-",
+  "back": "Gastro: Magen. Entero: Darm. Beispiel: Die Gastroenteritis betrifft Magen und Darm."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Wortstamm nephro-",
+  "back": "Bezieht sich auf die Niere. Beispiel: Die Nephrologie behandelt Nierenerkrankungen."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Wortstamm neuro-",
+  "back": "Bezieht sich auf Nerven. Beispiel: Die Neurologie diagnostiziert Schlaganfälle."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Wortstamm osteo- und arthro-",
+  "back": "Osteo: Knochen. Arthro: Gelenk. Beispiel: Die Arthroskopie spiegelt ein Gelenk."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Abkürzung AZ und EZ",
+  "back": "Allgemeinzustand und Ernährungszustand. Beispiel: AZ reduziert, EZ normal."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Abkürzung RR",
+  "back": "Blutdruck nach Riva-Rocci. Beispiel: RR 130 zu 80 mmHg."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Abkürzung HF und SpO2",
+  "back": "HF: Herzfrequenz. SpO2: periphere Sauerstoffsättigung. Beispiel: HF 88 pro Minute, SpO2 96 Prozent."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Abkürzung DD",
+  "back": "Differenzialdiagnose, andere mögliche Ursachen. Beispiel: DD: Pneumonie, Lungenembolie."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Nebendiagnose und Komorbidität",
+  "back": "Begleiterkrankungen eines Patienten. Beispiel: Als Nebendiagnose besteht eine Hypertonie."
+ },
+ {
+  "domain": "fachsprache_umgangssprache",
+  "front": "Abkürzung BZ",
+  "back": "Blutzucker. Beispiel: Der BZ liegt bei 180 mg/dl."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Hören im telc Medizin: Teile und Dauer",
+  "back": "Vier Teile, etwa 40 Minuten. Beispiel: Vor dem Hören die Aufgaben lesen."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Schreiben im telc Medizin",
+  "back": "Zwei Aufgaben in 60 Minuten: Arztbrief ergänzen und E-Mail an Kollegen. Beispiel: Beide Aufgaben vorher einplanen."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Mündliche Prüfung",
+  "back": "Drei Teile, etwa 45 Minuten, meist zwei Prüflinge, zehn Minuten Vorbereitung. Beispiel: Arzt-Patienten-Gespräch, Arzt-Arzt, Fallvorstellung."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Lesen im telc Medizin",
+  "back": "Drei Teile mit berufsbezogenen Texten. Beispiel: Leitlinienauszug mit Zuordnungsaufgabe."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Sprachbausteine im telc Medizin",
+  "back": "Zwei Teile mit Lückentexten zu Grammatik und Wortschatz. Beispiel: Welche Präposition passt in die Lücke?"
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Ergebnisniveau",
+  "back": "B2 oder C1, sonst darunter. Beispiel: Die Prüfung kann nur als Ganzes abgelegt werden."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Teilprüfung",
+  "back": "Nicht möglich, die Prüfung gilt als Ganzes. Beispiel: Einzelne Teile können nicht separat zertifiziert werden."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Unterschied B2 und C1",
+  "back": "C1 verlangt flexibleren Ausdruck und komplexere Strukturen. Beispiel: Mehr Nominalstil und Partizipialattribute."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Strategie Hören",
+  "back": "Aufgaben vorher lesen und gezielt auf Details achten. Beispiel: Schlüsselwörter markieren."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Strategie Lesen",
+  "back": "Zuerst Aufgaben lesen, Schlüsselwörter suchen. Beispiel: Antwort immer im Text belegen."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Strategie Schreiben",
+  "back": "Alle Leitpunkte aufgreifen, Register wahren, Zeit zum Korrekturlesen lassen. Beispiel: Anrede und Gruß nicht vergessen."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Strategie Sprechen",
+  "back": "Redemittel üben, in Rollenspielen sprechen. Beispiel: Aufnahmen eigener Gespräche anhören."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Bewertungskriterien Schreiben",
+  "back": "Aufgabenerfüllung, Register und sprachliche Korrektheit. Beispiel: Alle Leitpunkte einer E-Mail erfüllen."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Register bei Kollegen",
+  "back": "Höflich, sachlich, formell. Beispiel: Wir bitten um Mitbeurteilung."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Fallvorstellung",
+  "back": "Alter, Beschwerden, Befund, Verdachtsdiagnose, Plan. Beispiel: Ich stelle Ihnen eine 58-jährige Patientin vor."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Transkript",
+  "back": "Abgedruckter Hörtext zum Üben. Beispiel: In der Übungsbank ersetzt es die Audioaufnahme."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Umschreiben",
+  "back": "Fehlt ein Wort, umschreiben statt abbrechen. Beispiel: Statt Gerät sagen: das Gerät zur Messung des Blutdrucks."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Zeitmanagement Prüfung",
+  "back": "Aufgaben einteilen, keine Frage zu lange bearbeiten. Beispiel: Schwierige Aufgabe markieren und weitermachen."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Raten bei Unsicherheit",
+  "back": "Eine fundierte Antwort markieren statt leer lassen. Beispiel: Zwei Optionen ausschließen, dann wählen."
+ },
+ {
+  "domain": "pruefungsformat_strategie",
+  "front": "Offizielle Bewertungsgrenzen",
+  "back": "Beim Prüfungsanbieter erfragen, nicht raten. Beispiel: Vor der Anmeldung die aktuellen Angaben prüfen."
+ }
+]
